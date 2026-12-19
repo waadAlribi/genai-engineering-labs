@@ -8,5 +8,3 @@ Hands-on labs from my **IBM Generative AI Engineering** learning path on Courser
 
 **Stack:** Python · PyTorch · Hugging Face Transformers · Google Colab
 
----
-Waad Alribi · Computer Science, Umm Al-Qura University
